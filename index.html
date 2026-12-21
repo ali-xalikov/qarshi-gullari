@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf7f3">
+<title>Qarshi Gullari — Guldastalar va gulli savatlar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="bloom" viewBox="0 0 48 48"><g fill="currentColor"><ellipse cx="24" cy="11" rx="7" ry="11"/><ellipse cx="24" cy="11" rx="7" ry="11" transform="rotate(60 24 24)"/><ellipse cx="24" cy="11" rx="7" ry="11" transform="rotate(120 24 24)"/><ellipse cx="24" cy="11" rx="7" ry="11" transform="rotate(180 24 24)"/><ellipse cx="24" cy="11" rx="7" ry="11" transform="rotate(240 24 24)"/><ellipse cx="24" cy="11" rx="7" ry="11" transform="rotate(300 24 24)"/></g><circle cx="24" cy="24" r="5" fill="#f4d8aa"/></symbol>
+<symbol id="bag" viewBox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8Zm4 0V6a3 3 0 0 1 6 0v2"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+</svg>
+<header class="site-header">
+<div class="header-inner">
+<a class="brand" href="#home" aria-label="Qarshi Gullari bosh sahifa"><svg class="brand-mark"><use href="#bloom"/></svg><span>Qarshi Gullari<small>Gul do‘koni</small></span></a>
+<nav class="main-nav" aria-label="Asosiy menyu"><a href="#catalog">Katalog</a><a href="#order-guide">Buyurtma tartibi</a></nav>
+<button class="cart-trigger" id="openCart"><svg class="icon"><use href="#bag"/></svg><span>Savat</span><b id="cartCount">0</b></button>
+</div>
+</header>
+<main id="home" class="page">
+<section class="hero" aria-labelledby="heroTitle">
+<div class="hero-copy">
+<div class="location"><span></span> Qarshi shahri</div>
+<h1 id="heroTitle">Qarshi Gullari</h1>
+<p>Yaqinlaringiz uchun guldasta va gulli savatlarni tanlang.</p>
+<a class="primary hero-button" href="#catalog">Gullarni ko‘rish <svg class="icon"><use href="#arrow"/></svg></a>
+</div>
+<div class="hero-photo"><img src="assets/gul-4.webp" alt="Qizil atirgullardan tayyorlangan guldasta"><span class="photo-caption">Qizil atirgullar</span></div>
+</section>
+<section id="catalog" class="catalog" aria-labelledby="catalogTitle">
+<div class="section-head"><div><h2 id="catalogTitle">Gullar katalogi</h2><p>O‘zingizga yoqqan kompozitsiyani tanlang.</p></div><label class="sort">Saralash <select id="sort"><option value="default">Tavsiya etilgan</option><option value="low">Arzonidan</option><option value="high">Qimmatidan</option></select></label></div>
+<div class="filter-row"><div id="filters" class="filters" aria-label="Kategoriyalar"></div><span id="resultCount" class="result-count"></span></div>
+<div id="products" class="product-grid"></div>
+</section>
+<section class="guide" id="order-guide"><h2>Qanday buyurtma beriladi?</h2><div class="steps"><p><b>1</b> Gulni tanlang</p><p><b>2</b> Savatga qo‘shing</p><p><b>3</b> Buyurtma formasini to‘ldiring</p></div><small>Bu demo. Buyurtmalar sotuvchiga yuborilmaydi.</small></section>
+</main>
+<footer class="site-footer">Qarshi Gullari · Demo katalog</footer>
+<dialog id="cartDialog" class="modal"><div class="modal-head"><h2>Savat</h2><button class="close" data-close="cartDialog" aria-label="Yopish">×</button></div><div id="cartBody"></div></dialog>
+<dialog id="productDialog" class="modal product-modal"><div id="productBody"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
